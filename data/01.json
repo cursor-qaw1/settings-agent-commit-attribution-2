@@ -1,0 +1,19 @@
+{
+  "fileId": "01",
+  "name": "File 01",
+  "items": [
+    { "k": "a", "v": 1 },
+    { "k": "b", "v": 2 },
+    { "k": "c", "v": 3 }
+  ],
+  "round1": { "note": "added", "count": 1 },
+  "round2": { "itemsCount": 3, "hasA": true },
+  "round3": { "checksum": 6 },
+  "round4": { "tags": ["r4", "file-01"] },
+  "round5": { "items": [{ "k": "a", "v": 1 }, { "k": "b", "v": 2 }, { "k": "c", "v": 3 }] },
+  "round6": { "items": [{ "k": "a", "v": 2 }, { "k": "b", "v": 3 }, { "k": "c", "v": 4 }] },
+  "round7": { "meta": { "updatedBy": "cursor", "updatedAt": "2025-03-04" } },
+  "round8": { "flags": { "isEvenFile": false } },
+  "round9": { "summary": "File 01 has 3 items" },
+  "round10": { "done": true }
+}
